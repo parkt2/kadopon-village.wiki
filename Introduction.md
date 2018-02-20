@@ -1,6 +1,3 @@
-Introduction
-============
-
 Kadopon is built on the Redux/React framework, with a MongoDB backend and the Jest testing suite.
 
 ## Getting Started
