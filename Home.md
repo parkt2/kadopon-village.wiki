@@ -1,1 +1,4 @@
-Welcome to the kadopon-village wiki!
+kadopon-village/docs
+====================
+
+Documentation for both the game and implementation.
