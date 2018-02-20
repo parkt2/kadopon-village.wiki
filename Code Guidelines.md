@@ -1,6 +1,3 @@
-Code Guidelines
-===============
-
 ## Contributing for Collaborators
 This is specifically for collaborators with push access.
 

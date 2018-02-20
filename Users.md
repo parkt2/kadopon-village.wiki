@@ -1,6 +1,3 @@
-Users
-=====
-
 ## Registering
 Users register using a simple form:
  * email (fairly simple validation)

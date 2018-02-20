@@ -1,6 +1,3 @@
-Boards
-======
-
 ## High-level overview
 Kadopon will operate on linked `Board` and `BoardState` objects. This is not to
 be confused with `Game` and `GameState` objects, which hold game-related data.
