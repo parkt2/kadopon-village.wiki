@@ -41,7 +41,50 @@ fixes #3...
 
 When merging from feature to master, just copy the fixes into the pull request and automation will handle them.
 
-## ESLint
+## C++
+
+### Tabs vs. Spaces
+2 spaces, no tabs. Make your editor output 2 spaces to a tab.
+
+### Includes
+The first block of includes should be standard libraries, while the second block should be local paths
+and compiled libraries:
+
+```c++
+#include <algorithm>
+#include <iterator>
+#include <map>
+#include <set>
+#include <string>
+#include <utility>
+#include <vector>
+
+#include "catch.hpp"
+#include "entityx/entityx.h"
+```
+
+### Naming scheme
+In following the naming scheme of the STL and Boost, please use snake_case:
+
+```c++
+int my_integer;
+```
+
+### Class files
+Generally try to separate interface from implementation unless it makes sense not to, using the PIMPL
+idiom to achieve true separation of interface from implementation. This means matching header files
+(`hpp`) and class files (`cpp`). Naturally these should be snake_case as well:
+
+```
+character_entity.cpp
+character_entity.hpp
+life_component.cpp
+life_component.hpp
+```
+
+Do not shorten names unless it is common to do so. If you have to ask, then don't shorten it.
+
+## Javascript / ES6
 We have an eslintrc using most of the airbnb defaults - make sure you're using this! Lint often so you don't mess up existing code or contribute differently-formatted code to the existing codebase.
 
 ### Imports
@@ -67,7 +110,7 @@ import local from "./local";
 ```
 
 ### Tabs and Spaces
-Tabs please - just to support the various different spacing lengths people use. Spaces should be used for aligning comments.
+2 spaces, no tabs. Make your editor output 2 spaces to a tab.
 
 ### Quotes
 Double quotes!
