@@ -64,22 +64,33 @@ and compiled libraries:
 ```
 
 ### Naming scheme
-In following the naming scheme of the STL and Boost, please use snake_case:
+In following the naming scheme of the STL and Boost, please use snake_case for members:
 
 ```c++
 int my_integer;
+void add_modifier(int m);
+```
+
+Furthermore, to differentiate private variables from public/protected, add a trailing underscore:
+
+```c++
+public:
+  std::string pub_id;
+private:
+	std::string priv_id_;
 ```
 
 ### Class files
 Generally try to separate interface from implementation unless it makes sense not to, using the PIMPL
 idiom to achieve true separation of interface from implementation. This means matching header files
-(`hpp`) and class files (`cpp`). Naturally these should be snake_case as well:
+(`hpp`) and class files (`cpp`). Class files should be Pascal case so as to differentiate them from
+member names.
 
 ```
-character_entity.cpp
-character_entity.hpp
-life_component.cpp
-life_component.hpp
+Life.hpp
+ScalingComponent.hpp
+ScalingModifierSystem.hpp
+ScalingModifierSystem.cpp
 ```
 
 Do not shorten names unless it is common to do so. If you have to ask, then don't shorten it.
