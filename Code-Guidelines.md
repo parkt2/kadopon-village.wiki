@@ -77,7 +77,7 @@ Furthermore, to differentiate private variables from public/protected, add a tra
 public:
   std::string pub_id;
 private:
-	std::string priv_id_;
+  std::string priv_id_;
 ```
 
 ### Class files
@@ -104,9 +104,9 @@ Favor es6 imports whenever possible:
 ```js
 import x from "y";
 import {
-	a,
-	b,
-	c,
+  a,
+  b,
+  c,
 } from "alphabet";
 import { single } from "multiple";
 ```
